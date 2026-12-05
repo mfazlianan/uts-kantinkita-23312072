@@ -26,3 +26,7 @@ KantinKita adalah aplikasi berbasis web yang dirancang untuk mendigitalisasi ope
 - `docs/kebutuhan-nonfungsional.md` — Daftar kebutuhan nonfungsional terukur.
 - `docs/user-stories.md` — Daftar user story beserta prioritas dan referensi Issue.
 - `docs/acceptance-criteria.md` — Kriteria penerimaan untuk pengujian fitur utama.
+## Cara Menggunakan Repositori
+1. **Salin repositori ke komputer lokal:**
+   ```bash
+   git clone [https://github.com/mfazlianan/uts-kantinkita-23312072.git](https://github.com/mfazlianan/uts-kantinkita-23312072.git)
