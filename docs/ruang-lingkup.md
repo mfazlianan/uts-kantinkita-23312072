@@ -8,4 +8,6 @@
 
 ## Fitur Di Luar Lingkup (Out-of-Scope)
 1. **Layanan Pengantaran ke Gedung Kuliah (Delivery):** Sistem hanya melayani pengambilan langsung di area kantin.
+   - *Alasan Pengecualian:* Keterbatasan tenaga kurir di tiap stan kantin serta fokus rilis pertama adalah mempercepat alur transaksi dan antrean di lokasi kantin.
 2. **Integrasi Payment Gateway Otomatis:** Verifikasi pembayaran non-tunai pada rilis pertama masih dicatat secara manual oleh kasir.
+   - *Alasan Pengecualian:* Membutuhkan proses perizinan merchant dan biaya administrasi pihak ketiga yang berada di luar target waktu pengembangan rilis awal.
